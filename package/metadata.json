@@ -22,12 +22,14 @@
         "Category": "Windows and Tasks",
         "Description": "More modern taskbar-style window switcher displaying icons and text, with some improvments and customization options",
         "Description[ru]": "Многофункциональная настраиваемая панель задач с современным дизайном и приятными анимациями",
+        "Description[tr]": "Simgeleri ve metinleri gösteren, gelişmiş özelleştirme ve canlandırma seçeneklerine sahip modern görev yöneticisi",
         "EnabledByDefault": true,
         "Icon": "preferences-system-windows-effect-highlightwindow",
         "Id": "io.github.daydve.fancytasksng",
         "License": "GPL-3.0+",
         "Name": "Fancy Tasks NG",
         "Name[ru]": "Fancy Tasks NG",
+        "Name[tr]": "Fancy Tasks NG",
         "ServiceTypes": [
             "Plasma/Applet"
         ],

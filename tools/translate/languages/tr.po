@@ -1,0 +1,1211 @@
+# Turkish translation for FancyTasksNG
+# Copyright (C) 2026
+# This file is distributed under the same license as the fancytasksng package.
+# Kadir HAMZA <akdrhmz@users.noreply.github.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: fancytasksng\n"
+"Report-Msgid-Bugs-To: https://github.com/daydve/FancyTasksNG\n"
+"POT-Creation-Date: 2026-11-05 18:35+0200\n"
+"PO-Revision-Date: 2026-12-05 18:35+0300\n"
+"Last-Translator: Kadir HAMZA <akdrhmz@users.noreply.github.com>\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "This option is disabled when the widget is on a panel."
+msgstr "Bu seçenek araç takımı bir paneldeyken devre dışıdır."
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Floating Mode Settings:"
+msgstr "Yüzen Kip Ayarları:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Override system direction"
+msgstr "Sistem yönünü geçersiz kıl"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "As on top panel"
+msgstr "Üst paneldeki gibi"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "As on bottom panel"
+msgstr "Alt paneldeki gibi"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "As on left panel"
+msgstr "Sol paneldeki gibi"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "As on right panel"
+msgstr "Sağ paneldeki gibi"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "When a window wants attention:"
+msgstr "Bir pencere dikkat istediğinde:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Unhide panel when a window wants attention"
+msgstr "Bir pencere dikkat istediğinde paneli görünür yap"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Animate task icon when a window wants attention"
+msgstr "Bir pencere dikkat istediğinde görev simgesini canlandır"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Colorize the task button when a window wants attention"
+msgstr "Bir pencere dikkat istediğinde görev düğmesini renklendir"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Layout settings:"
+msgstr "Yerleşim ayarları:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "These options are only available when the widget is on a panel."
+msgstr "Bu seçenekler yalnızca araç takımı bir paneldeyken kullanılabilir."
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "These options are only available in icon-only mode."
+msgstr "Bu seçenekler yalnızca simge kipinde kullanılabilir."
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Fill free space on panel"
+msgstr "Paneldeki boş alanı doldur"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Alignment:"
+msgstr "Hizalama:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Edge"
+msgstr "Kenar"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Center"
+msgstr "Orta"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Context menu:"
+msgstr "Bağlam menüsü:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Hide 'Move to Desktop' if only one virtual desktop is used"
+msgstr "Yalnızca tek sanal masaüstü kullanılıyorsa 'Masaüstüne Taşı' ögesini gizle"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Show browsing history in the context menu of web browsers (Experimental)"
+msgstr "Web tarayıcılarının bağlam menüsünde tarama geçmişini göster (Deneysel)"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Number of browser history items:"
+msgstr "Tarayıcı geçmişi öge sayısı:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Effects:"
+msgstr "Efektler:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Glow following the cursor over task buttons"
+msgstr "Görev düğmeleri üzerinde imleci izleyen parıltı"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Configuration:"
+msgstr "Yapılandırma:"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Export Configuration…"
+msgstr "Yapılandırmayı Dışa Aktar…"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Import Configuration…"
+msgstr "Yapılandırmayı İçe Aktar…"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Export FancyTasksNG Configuration"
+msgstr "FancyTasksNG Yapılandırmasını Dışa Aktar"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "JSON files (*.json)"
+msgstr "JSON dosyaları (*.json)"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Import FancyTasksNG Configuration"
+msgstr "FancyTasksNG Yapılandırmasını İçe Aktar"
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Configuration exported successfully."
+msgstr "Yapılandırma başarıyla dışa aktarıldı."
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Failed to export configuration."
+msgstr "Yapılandırma dışa aktarılamadı."
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Failed to read the configuration file."
+msgstr "Yapılandırma dosyası okunamadı."
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "This file is not a valid FancyTasksNG configuration."
+msgstr "Bu dosya geçerli bir FancyTasksNG yapılandırması değil."
+
+#: package/contents/config/ConfigAdvanced.qml
+msgid "Configuration imported. Click Apply to save the changes."
+msgstr "Yapılandırma içe aktarıldı. Değişiklikleri kaydetmek için Uygula'ya tıklayın."
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Use plasma borders"
+msgstr "Plasma kenarlıklarını kullan"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Display:"
+msgstr "Görünüm:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Classic panel"
+msgstr "Klasik panel"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Show icons only"
+msgstr "Yalnızca simgeleri göster"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Icon size:"
+msgstr "Simge boyutu:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Relative"
+msgstr "Göreceli"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Absolute"
+msgstr "Mutlak"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Reset to default"
+msgstr "Varsayılana sıfırla"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Scale icons from panel edge"
+msgstr "Simgeleri panel kenarından ölçekle"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Edge offset (px):"
+msgstr "Kenar uzaklığı (piksel):"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Icon hover effects"
+msgstr "Simge üzerine gelme efektleri"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Hover style:"
+msgstr "Üzerine gelme stili:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Simple"
+msgstr "Basit"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Parabolic"
+msgstr "Parabolik"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Icon zoom factor (px):"
+msgstr "Simge yakınlaştırma oranı (piksel):"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "How much the icon should grow when hovered (in pixels)"
+msgstr "Üzerine gelindiğinde simgenin kaç piksel büyüyeceği"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Zoom animation duration (ms):"
+msgstr "Yakınlaştırma canlandırma süresi (ms):"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Duration of the zoom animation in milliseconds"
+msgstr "Yakınlaştırma canlandırmasının milisaniye cinsinden süresi"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Disable plasma context decorations"
+msgstr "Plasma bağlam dekorasyonlarını devre dışı bırak"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Button Colors:"
+msgstr "Düğme Renkleri:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Using Plasma Style/Accent"
+msgstr "Plasma stili/vurgu rengini kullan"
+
+#: package/contents/config/ConfigAppearance.qml package/contents/config/ConfigIndicators.qml
+msgid "Use dominant icon color"
+msgstr "Baskın simge rengini kullan"
+
+#: package/contents/config/ConfigAppearance.qml package/contents/config/ConfigIndicators.qml
+msgid "Custom color"
+msgstr "Özel renk"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "For inactive buttons:"
+msgstr "Etkin olmayan düğmeler için:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Hide backgrounds for inactive buttons"
+msgstr "Etkin olmayan düğmelerin arka planını gizle"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Colorize inactive buttons"
+msgstr "Etkin olmayan düğmeleri renklendir"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Maximum button width (px):"
+msgstr "En yüksek düğme genişliği (piksel):"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Fit button width to its title"
+msgstr "Düğme genişliğini başlığına göre ayarla"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Minimum button width (px):"
+msgstr "En düşük düğme genişliği (piksel):"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Space between taskbar items (px):"
+msgstr "Görev çubuğu ögeleri arası boşluk (piksel):"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Icon Shape:"
+msgstr "Simge Şekli:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Clip icons to a custom shape"
+msgstr "Simgeleri özel bir şekle kırp"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Icon corner radius:"
+msgstr "Simge köşe yuvarlaklığı:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Show background under clipped icons"
+msgstr "Kırpılmış simgelerin altında arka plan göster"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Background color source:"
+msgstr "Arka plan renk kaynağı:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Dominant icon color"
+msgstr "Baskın simge rengi"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Average icon color"
+msgstr "Ortalama simge rengi"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Plasma accent color"
+msgstr "Plasma vurgu rengi"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Background opacity:"
+msgstr "Arka plan opaklığı:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Use multi-column view:"
+msgstr "Çok sütunlu görünümü kullan:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Use multi-row view:"
+msgstr "Çok satırlı görünümü kullan:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Never"
+msgstr "Hiçbir zaman"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "When panel is low on space and thick enough"
+msgstr "Panelde yer azaldığında ve yeterince kalınsa"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Always when panel is thick enough"
+msgstr "Panel yeterince kalın olduğunda her zaman"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Maximum columns:"
+msgstr "En fazla sütun:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Maximum rows:"
+msgstr "En fazla satır:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Inner padding:"
+msgstr "İç dolgu:"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Small"
+msgstr "Küçük"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Normal"
+msgstr "Normal"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Large"
+msgstr "Büyük"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Huge"
+msgstr "Çok Büyük"
+
+#: package/contents/config/ConfigAppearance.qml
+msgid "Automatically set to Large when in Touch mode"
+msgstr "Dokunmatik kipte otomatik olarak Büyük yap"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Grouping of tasks:"
+msgstr "Görevleri gruplama:"
+
+#: package/contents/config/ConfigBehavior.qml package/contents/config/ConfigIndicators.qml
+msgctxt "State"
+msgid "Disabled"
+msgstr "Devre Dışı"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Place windows of one application side-by-side"
+msgstr "Aynı uygulamanın pencerelerini yan yana yerleştir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Combine into one button by application name"
+msgstr "Uygulama adına göre tek düğmede birleştir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Standard group overlay"
+msgstr "Standart grup katmanı"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Sort tasks:"
+msgstr "Görevleri sırala:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Manually"
+msgstr "Elle"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Alphabetically"
+msgstr "Alfabetik"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "By desktop"
+msgstr "Masaüstüne göre"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "By activity"
+msgstr "Etkinliğe göre"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "By horizontal window position"
+msgstr "Yatay pencere konumuna göre"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Keep launchers separate"
+msgstr "Başlatıcıları ayrı tut"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Pinned apps always come first and stay in place when launched. Pinned apps can be dragged among themselves, other tasks among themselves."
+msgstr "Sabitlenen uygulamalar her zaman başta durur ve açıldıklarında yerlerinde kalır. Sabitlenen uygulamalar kendi aralarında, diğer görevler kendi aralarında sürüklenebilir."
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Drag any task anywhere. A newly opened window of a pinned app goes to the end of the list."
+msgstr "Herhangi bir görevi istediğiniz yere sürükleyin. Sabitlenmiş bir uygulamanın yeni açılan penceresi listenin sonuna gider."
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Clicking active task minimizes the task"
+msgstr "Etkin göreve tıklamak görevi küçültür"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Middle-clicking any task:"
+msgstr "Herhangi bir göreve orta tıklama:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Does nothing"
+msgstr "Hiçbir şey yapmaz"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Closes window or group"
+msgstr "Pencereyi veya grubu kapatır"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Opens a new window"
+msgstr "Yeni bir pencere açar"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Minimizes/Restores window or group"
+msgstr "Pencereyi veya grubu küçültür/geri yükler"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Toggles grouping"
+msgstr "Gruplamayı açar/kapatır"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Brings it to the current virtual desktop"
+msgstr "Geçerli sanal masaüstüne getirir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Animation of closing/removing an icon from the panel"
+msgstr "Panelden simge kapatma/kaldırma canlandırması"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Mouse wheel:"
+msgstr "Fare tekerleği:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Cycles through all tasks"
+msgstr "Tüm görevler arasında geçiş yapar"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Cycles through all tasks (skip minimized)"
+msgstr "Tüm görevler arasında geçiş yapar (küçültülenleri atla)"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Cycles through tasks of the current group"
+msgstr "Geçerli grubun görevleri arasında geçiş yapar"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Cycles through tasks of the current group (skip minimized)"
+msgstr "Geçerli grubun görevleri arasında geçiş yapar (küçültülenleri atla)"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Adjusts volume of the window"
+msgstr "Pencerenin ses düzeyini ayarlar"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Adjust system volume with Shift key"
+msgstr "Shift tuşu ile sistem sesini ayarla"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Additional action with Ctrl key"
+msgstr "Ctrl tuşu ile ek eylem"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Show tooltips when hovering over task buttons"
+msgstr "Görev düğmelerinin üzerine gelindiğinde ipuçlarını göster"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Show window thumbnails in tooltips"
+msgstr "İpuçlarında pencere önizlemelerini göster"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Thumbnail aspect ratio:"
+msgstr "Önizleme en-boy oranı:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Match screen aspect ratio"
+msgstr "Ekran en-boy oranıyla eşleştir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Match window aspect ratio"
+msgstr "Pencere en-boy oranıyla eşleştir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Hide other windows when hovering over a window in the tooltip"
+msgstr "İpucundaki bir pencerenin üzerine gelindiğinde diğer pencereleri gizle"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Show media controls"
+msgstr "Ortam denetimlerini göster"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Media controls location:"
+msgstr "Ortam denetimleri konumu:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "On thumbnails (Overlay)"
+msgstr "Önizlemelerin üzerinde (Katman)"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Under thumbnails"
+msgstr "Önizlemelerin altında"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "In group tooltips:"
+msgstr "Grup ipuçlarında:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "One panel below the windows"
+msgstr "Pencerelerin altında tek panel"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Hidden"
+msgstr "Gizli"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "For apps that play from one process for all their windows, such as web browsers. Apps with a process per window keep their controls on each window."
+msgstr "Web tarayıcıları gibi tüm pencereleri için tek süreçten medya oynatan uygulamalar içindir. Pencere başına ayrı süreç kullanan uygulamalarda denetimler her pencerede kalır."
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Clicking group button:"
+msgstr "Grup düğmesine tıklama:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Cycles through tasks"
+msgstr "Görevler arasında geçiş yapar"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Shows small window previews"
+msgstr "Küçük pencere önizlemelerini gösterir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Shows large window previews"
+msgstr "Büyük pencere önizlemelerini gösterir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Shows textual list"
+msgstr "Metin listesini gösterir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Show only tasks:"
+msgstr "Yalnızca şu görevleri göster:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "From current screen"
+msgstr "Geçerli ekrandan"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "From current desktop"
+msgstr "Geçerli masaüstünden"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "From current activity"
+msgstr "Geçerli etkinlikten"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Invert selected filters"
+msgstr "Seçili süzgeçleri tersine çevir"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Hide matching tasks instead of showing them."
+msgstr "Eşleşen görevleri göstermek yerine gizler."
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "In any state"
+msgstr "Herhangi bir durumda"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Only minimized"
+msgstr "Yalnızca küçültülenler"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "Only not minimized"
+msgstr "Yalnızca küçültülmemiş olanlar"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "New tasks appear:"
+msgstr "Yeni görevlerin görüneceği yer:"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "On the bottom"
+msgstr "Altta"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "To the right"
+msgstr "Sağda"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "To the left"
+msgstr "Solda"
+
+#: package/contents/config/ConfigBehavior.qml
+msgid "On the top"
+msgstr "Üstte"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Active application indicators:"
+msgstr "Etkin uygulama göstergeleri:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgctxt "State"
+msgid "Enabled"
+msgstr "Etkin"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Animate indicators"
+msgstr "Göstergeleri canlandır"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Style:"
+msgstr "Stil:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Line"
+msgstr "Çizgi"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Dashes"
+msgstr "Kesikli çizgi"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Override indicator location"
+msgstr "Gösterge konumunu geçersiz kıl"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Bottom"
+msgstr "Alt"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Left"
+msgstr "Sol"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Right"
+msgstr "Sağ"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Top"
+msgstr "Üst"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Edge offset:"
+msgstr "Kenar uzaklığı:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Thickness:"
+msgstr "Kalınlık:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Segment length:"
+msgstr "Parça uzunluğu:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Resize indicators on activation/hover"
+msgstr "Etkinleştirme/üzerine gelmede göstergeleri yeniden boyutlandır"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Length:"
+msgstr "Uzunluk:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Segment alignment:"
+msgstr "Parça hizalaması:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Align Left"
+msgstr "Sola Hizala"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Align Center"
+msgstr "Ortaya Hizala"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Align Right"
+msgstr "Sağa Hizala"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Align Top"
+msgstr "Üste Hizala"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Align Bottom"
+msgstr "Alta Hizala"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Separate settings for hovered indicators"
+msgstr "Üzerine gelinen göstergeler için ayrı ayarlar"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Separate settings for group indicators"
+msgstr "Grup göstergeleri için ayrı ayarlar"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Highlight active window in group"
+msgstr "Gruptaki etkin pencereyi vurgula"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Dim inactive indicators"
+msgstr "Etkin olmayan göstergeleri soluklaştır"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Inactive indicator opacity:"
+msgstr "Etkin olmayan gösterge opaklığı:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Roundness:"
+msgstr "Yuvarlaklık:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Side padding:"
+msgstr "Yan dolgu:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Max segments:"
+msgstr "En fazla parça:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Show '+' on overflow"
+msgstr "Taşmada '+' göster"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Colors:"
+msgstr "Renkler:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Use plasma accent color"
+msgstr "Plasma vurgu rengini kullan"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Custom color:"
+msgstr "Özel renk:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Behavior:"
+msgstr "Davranış:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Desaturate when minimized"
+msgstr "Küçültüldüğünde rengini soldur"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Feedback:"
+msgstr "Geri bildirim:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Show badges"
+msgstr "Rozetleri göster"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Highlight new notifications"
+msgstr "Yeni bildirimleri vurgula"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Show badges on pinned application icons"
+msgstr "Sabitlenen uygulama simgelerinde rozetleri göster"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Show counters even when the application has no windows in the current view (e.g., minimized to tray or on another screen/desktop/activity)."
+msgstr "Uygulamanın geçerli görünümde penceresi olmasa bile sayaçları göster (ör. sistem tepsisine küçültülmüşse veya başka ekran/masaüstü/etkinlikteyse)."
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Badge background color:"
+msgstr "Rozet arka plan rengi:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Adaptive (theme color)"
+msgstr "Uyarlanabilir (tema rengi)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Fixed red (Classic)"
+msgstr "Sabit kırmızı (Klasik)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "System accent color"
+msgstr "Sistem vurgu rengi"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Custom badge color:"
+msgstr "Özel rozet rengi:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Mark applications playing audio"
+msgstr "Ses oynatan uygulamaları işaretle"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Progress:"
+msgstr "İlerleme:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Fill (Left-Right)"
+msgstr "Dolgu (Soldan Sağa)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Fill (Bottom-Top)"
+msgstr "Dolgu (Alttan Üste)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Strip (Top)"
+msgstr "Şerit (Üst)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Strip (Bottom)"
+msgstr "Şerit (Alt)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Strip (Left)"
+msgstr "Şerit (Sol)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Strip (Right)"
+msgstr "Şerit (Sağ)"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Progress color:"
+msgstr "İlerleme rengi:"
+
+#: package/contents/config/ConfigIndicators.qml
+msgid "Opacity:"
+msgstr "Opaklık:"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Default Web Browser"
+msgstr "Varsayılan Web Tarayıcısı"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Default File Manager"
+msgstr "Varsayılan Dosya Yöneticisi"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Default Mail Client"
+msgstr "Varsayılan Posta İstemcisi"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Browse the Web"
+msgstr "Web'de Gezin"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Manage Files"
+msgstr "Dosyaları Yönet"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Send and Receive Email"
+msgstr "E-posta Gönder ve Al"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Default Application"
+msgstr "Varsayılan Uygulama"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Add applications to pin to the taskbar. Drag items to reorder them."
+msgstr "Görev çubuğuna sabitlemek için uygulama ekleyin. Sıralamak için ögeleri sürükleyin."
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Unpin app by dragging its icon off the panel"
+msgstr "Simgesini panel dışına sürükleyerek uygulama sabitlemesini kaldır"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Play removal animation"
+msgstr "Kaldırma canlandırmasını oynat"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Add Application..."
+msgstr "Uygulama Ekle..."
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Add Special Launcher..."
+msgstr "Özel Başlatıcı Ekle..."
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Back"
+msgstr "Geri"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Add Application"
+msgstr "Uygulama Ekle"
+
+#: package/contents/config/ConfigPinnedApps.qml
+msgid "Search applications..."
+msgstr "Uygulama ara..."
+
+#: package/contents/config/LivePreview.qml
+msgid "Preview"
+msgstr "Önizleme"
+
+#: package/contents/config/LivePreview.qml
+msgid "Panel thickness (preview):"
+msgstr "Panel kalınlığı (önizleme):"
+
+#: package/contents/config/LivePreview.qml
+msgid "This setting only changes the appearance of this preview and does not affect your actual system panel."
+msgstr "Bu ayar yalnızca bu önizlemenin görünümünü değiştirir, gerçek sistem panelinizi etkilemez."
+
+#: package/contents/config/LivePreview.qml
+msgid "App name"
+msgstr "Uygulama adı"
+
+#: package/contents/config/LivePreview.qml
+msgid "Window title"
+msgstr "Pencere başlığı"
+
+#: package/contents/config/LivePreview.qml
+msgid "%1 — %2"
+msgstr "%1 — %2"
+
+#: package/contents/config/PinnedAppCard.qml
+msgid "Remove"
+msgstr "Kaldır"
+
+#: package/contents/config/config.qml
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: package/contents/config/config.qml
+msgid "Behavior"
+msgstr "Davranış"
+
+#: package/contents/config/config.qml
+msgid "Indicators"
+msgstr "Göstergeler"
+
+#: package/contents/config/config.qml
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: package/contents/config/config.qml
+msgid "Pinned Applications"
+msgstr "Sabitlenen Uygulamalar"
+
+#: package/contents/ui/Badge.qml
+msgctxt "Invalid"
+msgid "—"
+msgstr "—"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Places"
+msgstr "Yerler"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Recent Pages"
+msgstr "Son Sayfalar"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Recent Folders"
+msgstr "Son Klasörler"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Recent Documents"
+msgstr "Son Belgeler"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Trash"
+msgstr "Çöp Kutusu"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Forget Recent Files"
+msgstr "Son Dosyaları Unut"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "Play previous track"
+msgid "Previous Track"
+msgstr "Önceki Parça"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "Pause playback"
+msgid "Pause"
+msgstr "Duraklat"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "Start playback"
+msgid "Play"
+msgstr "Oynat"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "Play next track"
+msgid "Next Track"
+msgstr "Sonraki Parça"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "Stop playback"
+msgid "Stop"
+msgstr "Durdur"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "Quit media player app"
+msgid "Quit"
+msgstr "Çık"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "Open or bring to the front window of media player app"
+msgid "Restore"
+msgstr "Geri Yükle"
+
+#: package/contents/ui/ContextMenu.qml package/contents/ui/ToolTipInstance.qml
+msgid "Unmute"
+msgstr "Sesi Aç"
+
+#: package/contents/ui/ContextMenu.qml package/contents/ui/ToolTipInstance.qml package/contents/ui/ToolTipMediaBar.qml package/contents/ui/ToolTipMediaControls.qml
+#: package/contents/ui/ToolTipStreamList.qml
+msgid "Mute"
+msgstr "Sesi Kapat"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Launch"
+msgstr "Başlat"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Open New Window"
+msgstr "Yeni Pencere Aç"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Move to &Desktop"
+msgstr "&Masaüstüne Taşı"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Move &To Current Desktop"
+msgstr "&Geçerli Masaüstüne Taşı"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&All Desktops"
+msgstr "&Tüm Masaüstleri"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&New Desktop"
+msgstr "&Yeni Masaüstü"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Show in &Activities"
+msgstr "&Etkinliklerde Göster"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Add To Current Activity"
+msgstr "Geçerli Etkinliğe Ekle"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "All Activities"
+msgstr "Tüm Etkinlikler"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Move to %1"
+msgstr "%1 konumuna taşı"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&Pin to Task Manager"
+msgstr "Görev Yöneticisine &Sabitle"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "On All Activities"
+msgstr "Tüm Etkinliklerde"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "On The Current Activity"
+msgstr "Geçerli Etkinlikte"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Unpin from Task Manager"
+msgstr "Görev Yöneticisinden Sabitlemeyi Kaldır"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "More"
+msgstr "Daha Fazla"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&Move"
+msgstr "&Taşı"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Re&size"
+msgstr "&Yeniden Boyutlandır"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Ma&ximize"
+msgstr "&Ekranı Kapla"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Mi&nimize"
+msgstr "&Küçült"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Keep &Above Others"
+msgstr "Diğerlerinin &Üstünde Tut"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Keep &Below Others"
+msgstr "Diğerlerinin &Altında Tut"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&Fullscreen"
+msgstr "&Tam Ekran"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&Shade"
+msgstr "&Gölgele"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&No Titlebar and Frame"
+msgstr "&Başlık Çubuğu ve Çerçeve Yok"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&Hide from Screencast"
+msgstr "Ekran Kaydından &Gizle"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "Allow this program to be grouped"
+msgstr "Bu programın gruplanmasına izin ver"
+
+#: package/contents/ui/ContextMenu.qml
+msgctxt "@item:inmenu"
+msgid "&Close All"
+msgstr "&Tümünü Kapat"
+
+#: package/contents/ui/ContextMenu.qml
+msgid "&Close"
+msgstr "&Kapat"
+
+#: package/contents/ui/Task.qml
+msgctxt "@info:usagetip %1 application name"
+msgid "Launch %1"
+msgstr "%1 uygulamasını başlat"
+
+#: package/contents/ui/Task.qml
+msgctxt "@info:tooltip"
+msgid "There is %1 new message."
+msgid_plural "There are %1 new messages."
+msgstr[0] "%1 yeni ileti var."
+msgstr[1] "%1 yeni ileti var."
+
+#: package/contents/ui/Task.qml
+msgctxt "@info:usagetip %1 task name"
+msgid "Show Task tooltip for %1"
+msgstr "%1 için görev ipucunu göster"
+
+#: package/contents/ui/Task.qml
+msgctxt "@info:usagetip %1 task name"
+msgid "Show windows side by side for %1"
+msgstr "%1 pencerelerini yan yana göster"
+
+#: package/contents/ui/Task.qml
+msgctxt "@info:usagetip %1 task name"
+msgid "Open textual list of windows for %1"
+msgstr "%1 pencerelerinin metin listesini aç"
+
+#: package/contents/ui/Task.qml
+msgid "Activate %1"
+msgstr "%1 ögesini etkinleştir"
+
+#: package/contents/ui/ToolTipDelegate.qml package/contents/ui/ToolTipInstance.qml
+msgctxt "Comma-separated list of desktops"
+msgid "On %1"
+msgstr "%1 üzerinde"
+
+#: package/contents/ui/ToolTipDelegate.qml package/contents/ui/ToolTipInstance.qml
+msgctxt "Comma-separated list of desktops"
+msgid "Pinned to all desktops"
+msgstr "Tüm masaüstlerine sabitlendi"
+
+#: package/contents/ui/ToolTipDelegate.qml package/contents/ui/ToolTipInstance.qml
+msgctxt "Which virtual desktop a window is currently on"
+msgid "Available on all activities"
+msgstr "Tüm etkinliklerde kullanılabilir"
+
+#: package/contents/ui/ToolTipDelegate.qml package/contents/ui/ToolTipInstance.qml
+msgctxt "Activities a window is currently on (apart from the current one)"
+msgid "Also available on %1"
+msgstr "Ayrıca %1 etkinliğinde de kullanılabilir"
+
+#: package/contents/ui/ToolTipDelegate.qml package/contents/ui/ToolTipInstance.qml
+msgctxt "Which activities a window is currently on"
+msgid "Available on %1"
+msgstr "%1 etkinliğinde kullanılabilir"
+
+#: package/contents/ui/ToolTipStreamList.qml
+msgid "Show where this is playing"
+msgstr "Bunun nerede oynatıldığını göster"
+
+#: package/contents/ui/ToolTipStreamList.qml
+msgid "Audio stream"
+msgstr "Ses akışı"
+
+#: package/contents/ui/ToolTipStreamList.qml
+msgctxt "Stream name and its number among streams with the same name"
+msgid "%1 %2"
+msgstr "%1 %2"
